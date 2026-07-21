@@ -1,0 +1,37 @@
+# Place Kaggle dataset subfolders (39 disease classes) here.
+import shutil
+from pathlib import Path
+
+import kagglehub
+
+from src.config import config
+
+
+def download_via_kaggle():
+
+    destination = config.dataset_dir
+
+    destination.mkdir(parents=True, exist_ok=True)
+
+    print("Downloading dataset...")
+
+    source = Path(
+        kagglehub.dataset_download(
+            "linchundan/fundusimage1000"
+        )
+    )
+
+    print(f"Source : {source}")
+    print(f"Destination : {destination}")
+
+    if any(destination.iterdir()):
+        print("Dataset already exists.")
+        return
+
+    shutil.copytree(source, destination, dirs_exist_ok=True)
+
+    print("Dataset copied successfully.")
+
+
+if __name__ == "__main__":
+    download_via_kaggle()

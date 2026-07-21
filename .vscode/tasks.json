@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Install Dependencies",
+            "type": "shell",
+            "command": "pip install -r requirements.txt && pip install -e .",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Unit Tests",
+            "type": "shell",
+            "command": "pytest tests/",
+            "problemMatcher": []
+        },
+        {
+            "label": "Start TensorBoard",
+            "type": "shell",
+            "command": "tensorboard --logdir=outputs/logs",
+            "problemMatcher": []
+        },
+        {
+            "label": "Export ONNX & TorchScript",
+            "type": "shell",
+            "command": "python src/export_onnx.py && python src/export_torchscript.py",
+            "problemMatcher": []
+        }
+    ]
+}

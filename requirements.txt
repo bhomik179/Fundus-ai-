@@ -1,0 +1,37 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio
+
+# Data Processing & Math
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+Pillow>=9.5.0
+opencv-python>=4.7.0
+
+# Medical Visualization & Explainability
+matplotlib>=3.7.0
+seaborn>=0.12.0
+grad-cam>=1.4.8
+
+# Machine Learning Ops & Logging
+tqdm>=4.65.0
+tensorboard>=2.12.0
+python-dotenv>=1.0.0
+torchinfo>=1.8.0
+optuna>=3.1.0
+
+# Export Formats
+onnx>=1.14.0
+onnxruntime>=1.15.0
+
+# Web & API Frameworks & Reports
+fastapi>=0.95.0
+uvicorn[standard]>=0.22.0
+python-multipart>=0.0.6
+streamlit>=1.22.0
+reportlab>=3.6.0
+
+# Testing
+pytest>=7.3.0

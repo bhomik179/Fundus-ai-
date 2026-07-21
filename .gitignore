@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Distribution / Packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+
+# Environment & Config
+.env
+!.env.example
+
+# Datasets & Large Weights (Keep folders gitkept)
+dataset/*
+!dataset/.gitkeep
+models/*.pth
+models/*.pt
+models/*.onnx
+!models/.gitkeep
+
+# Outputs
+outputs/logs/*
+outputs/plots/*
+outputs/confusion_matrix/*
+outputs/checkpoints/*
+!outputs/**/.gitkeep
+
+# VS Code & IDE
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
